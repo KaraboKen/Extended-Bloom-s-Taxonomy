@@ -58,9 +58,6 @@ This is an **intentionally open exploration**, not a finished theory.
 The model is being developed in public. No validated framework yet.
 No empirical testing yet.
 
-- Read the full framework: [Taxonomy.txt](./Taxonomy.txt)
-- See open questions and next steps: [ROADMAP.md](./ROADMAP.md)
-- How to contribute or critique: [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 ## Contributing
 
