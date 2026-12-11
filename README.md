@@ -63,7 +63,7 @@ No empirical testing yet.
 
 This project is open to critique, collaboration and independent
 evaluation. If the problem interests you — or if you want to help build
-the framework — see [CONTRIBUTING.md](./Code/CONTRIBUTING.md).
+the framework — see [CONTRIBUTING.md](/CONTRIBUTING.md).
 
 ---
 
