@@ -3,7 +3,7 @@
 A conceptual framework for understanding learning and human development
 as an integrated process — cognitive, emotional, physical and behavioural.
 
-**Status:** Conceptual exploration · **Version:** 1.0 · **License:** TBD
+**Status:** Conceptual exploration · **Version:** 1.0 ·
 
 ---
 
@@ -63,7 +63,7 @@ No empirical testing yet.
 
 This project is open to critique, collaboration and independent
 evaluation. If the problem interests you — or if you want to help build
-the framework — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+the framework — see [CONTRIBUTING.md](./Code/CONTRIBUTING.md).
 
 ---
 
